@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Katalog Buku — PustakaKita</title>
+  <meta name="description" content="Katalog buku PustakaKita (proyek konsep): cari berdasarkan judul atau penulis, filter kategori, dan urutkan harga. Semua data buku adalah contoh.">
+  <meta property="og:title" content="Katalog Buku — PustakaKita">
+  <meta property="og:description" content="Cari buku fiksi, nonfiksi, anak, komik, teknologi, dan bisnis.">
+  <meta property="og:type" content="website">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site">
+    <div class="header-inner">
+      <a class="logo" href="index.html">Pustaka<span>Kita</span></a>
+      <nav class="main" aria-label="Navigasi utama">
+        <a href="index.html">Beranda</a>
+        <a href="katalog.html">Katalog</a>
+        <a href="keranjang.html" class="cart-link">Keranjang <span class="cart-badge" data-cart-count>0</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section aria-labelledby="katalog-judul">
+      <h2 id="katalog-judul">Katalog Buku</h2>
+      <p class="section-sub">Semua buku di bawah ini adalah data contoh untuk proyek konsep.</p>
+      <div class="toolbar">
+        <input type="search" id="search" placeholder="Cari judul atau penulis…" aria-label="Cari buku">
+        <select id="category-filter" aria-label="Filter kategori"></select>
+        <select id="sort" aria-label="Urutkan">
+          <option value="sold">Paling laris</option>
+          <option value="rating">Rating tertinggi</option>
+          <option value="price-asc">Harga: termurah</option>
+          <option value="price-desc">Harga: termahal</option>
+        </select>
+      </div>
+      <p id="result-count" aria-live="polite"></p>
+      <div class="grid" id="catalog-grid"></div>
+    </section>
+  </main>
+
+  <footer class="site">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h3><span data-store-name>PustakaKita</span></h3>
+          <p>Toko buku online — proyek konsep.</p>
+        </div>
+        <div>
+          <h3>Kontak (contoh)</h3>
+          <p data-store-address></p>
+          <p data-store-hours></p>
+          <p data-store-email></p>
+          <p data-store-phone></p>
+        </div>
+        <div>
+          <h3>Navigasi</h3>
+          <p><a href="index.html">Beranda</a></p>
+          <p><a href="katalog.html">Katalog</a></p>
+          <p><a href="keranjang.html">Keranjang</a></p>
+        </div>
+      </div>
+      <p class="concept-note">© <span id="year">2026</span> <span data-store-name>PustakaKita</span>. Proyek konsep berdasarkan brief Portolabs “Membuat Website E-Commerce untuk Toko Buku Online” (<a href="https://portolabs.id/app/brief/membuat-website-e-commerce-untuk-toko-buku-online">portolabs.id/app/brief/membuat-website-e-commerce-untuk-toko-buku-online</a>). Bukan toko sungguhan dan bukan klien berbayar. Semua data (buku, harga, stok, alamat, kontak) adalah data contoh.</p>
+    </div>
+  </footer>
+
+  <div id="toast" role="status" aria-live="polite"></div>
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
