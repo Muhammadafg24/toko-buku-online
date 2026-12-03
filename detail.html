@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Detail Buku — PustakaKita</title>
+  <meta name="description" content="Detail buku PustakaKita (proyek konsep). Lihat deskripsi, harga, stok, dan buku sejenis. Data buku adalah contoh.">
+  <meta property="og:type" content="website">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site">
+    <div class="header-inner">
+      <a class="logo" href="index.html">Pustaka<span>Kita</span></a>
+      <nav class="main" aria-label="Navigasi utama">
+        <a href="index.html">Beranda</a>
+        <a href="katalog.html">Katalog</a>
+        <a href="keranjang.html" class="cart-link">Keranjang <span class="cart-badge" data-cart-count>0</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section aria-label="Detail buku">
+      <div id="book-detail"></div>
+      <div class="note-box"><strong>Catatan:</strong> buku, harga, dan stok di halaman ini adalah <strong>data contoh</strong> untuk proyek konsep — bukan toko sungguhan.</div>
+    </section>
+  </main>
+
+  <footer class="site">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h3><span data-store-name>PustakaKita</span></h3>
+          <p>Toko buku online — proyek konsep.</p>
+        </div>
+        <div>
+          <h3>Kontak (contoh)</h3>
+          <p data-store-address></p>
+          <p data-store-hours></p>
+          <p data-store-email></p>
+          <p data-store-phone></p>
+        </div>
+        <div>
+          <h3>Navigasi</h3>
+          <p><a href="index.html">Beranda</a></p>
+          <p><a href="katalog.html">Katalog</a></p>
+          <p><a href="keranjang.html">Keranjang</a></p>
+        </div>
+      </div>
+      <p class="concept-note">© <span id="year">2026</span> <span data-store-name>PustakaKita</span>. Proyek konsep berdasarkan brief Portolabs “Membuat Website E-Commerce untuk Toko Buku Online” (<a href="https://portolabs.id/app/brief/membuat-website-e-commerce-untuk-toko-buku-online">portolabs.id/app/brief/membuat-website-e-commerce-untuk-toko-buku-online</a>). Bukan toko sungguhan dan bukan klien berbayar. Semua data (buku, harga, stok, alamat, kontak) adalah data contoh.</p>
+    </div>
+  </footer>
+
+  <div id="toast" role="status" aria-live="polite"></div>
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
